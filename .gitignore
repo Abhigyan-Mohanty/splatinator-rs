@@ -1,30 +1,4 @@
-# System files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Heavy binaries (downloaded automatically on first run)
-brush/
-gaussiansplat/
-
-# Local environment and setup state
-.venv/
-.cache/
-.splatinator_setup.json
-
-# PyInstaller build output
-build/
-dist/
-*.spec
-
-# Local outputs/data
-outputs/
-out/
-*.zip
-*.db
-!distorter/database.db
-
-# IDE settings
-.vscode/
-.idea/
+target/
+tools/env/
+tools/brush/
+projects/
